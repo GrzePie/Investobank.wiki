@@ -2,6 +2,10 @@ Test cases specified in the assignments can be found in `Citi.Investobank.Integr
 
 Role of the audit trail is fulfilled by `IInvestobankTradingModel` implementation - which stores all requests and results in event-sourcing-kind-of way. It could for example be saved to an object store.
 
+There should be added regular log as well, for debugging. 
+
+Another thing which should be added is fault handling. 
+
 Unit test coverage isn't perfect - but I hope it shows my skills regarding testing.
 
 Solution might seem a bit too bloated, but I wanted it to present at least some of my skills.
